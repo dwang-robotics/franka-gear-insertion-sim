@@ -8,6 +8,8 @@ A simulated Franka Panda arm picks up three spur gears and slides each one onto 
 
 > All results are from simulation. Nothing here was validated on a real robot.
 
+Status: research code from my lab work (June–November 2026), shared to show the method and results. It isn't maintained as a library.
+
 ## What the test does
 
 For each gear (small, medium, large), the arm:
