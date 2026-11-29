@@ -1,4 +1,4 @@
-# Robotic Gear Insertion: Contact-Force Analysis in Simulation
+# Robotic gear insertion: contact-force analysis in simulation
 
 A simulated Franka Panda arm picks up three spur gears and slides each one onto its shaft. I used it to find where unrealistic contact forces came from and to remove them.
 
@@ -23,11 +23,15 @@ Every logged step (10 ms) records:
 
 ## Results
 
-**Contact model.** Soft contacts let the fingers sink 10–23 mm into the gear, which dropped gears or pulled them back off the shaft. After tuning contact stiffness and damping, finger sink while holding fell from up to **9 mm to about 0.1 mm**. Every gear was placed in all 12 single-gear runs and in the full three-gear run.
+### Contact model
+
+Soft contacts let the fingers sink 10–23 mm into the gear, which dropped gears or pulled them back off the shaft. After tuning contact stiffness and damping, finger sink while holding fell from up to **9 mm to about 0.1 mm**. Every gear was placed in all 12 single-gear runs and in the full three-gear run.
 
 ![Only the stiffest fingers placed all three gears](media/finger_stiffness_outcomes.png)
 
-**Force spikes.** I traced the remaining spikes to five causes and fixed each one:
+### Force spikes
+
+I traced the remaining spikes to five causes and fixed each one:
 
 | Cause | Fix |
 |---|---|
@@ -37,7 +41,7 @@ Every logged step (10 ms) records:
 | Command jump when switching control modes | Start joint moves from the last command; fade out the arm-sag offset over 0.3 s |
 | Gear dropping 0.5 mm onto the shaft at release | Lower the gear onto the shaft before opening |
 
-**Large gear, original setup → final settings:**
+Large gear, original setup vs. final settings:
 
 | Spike | Original | Final |
 |---|---|---|
@@ -53,7 +57,8 @@ Every gear still seated within about 0.06 mm of the plate, with under 0.1° of t
 |---|---|
 | ![Forces on the large gear before](media/forces_large_gear_before.png) | ![Forces on the large gear after](media/forces_large_gear_after.png) |
 
-**Checks.**
+### Checks
+
 - Halving the timestep (2 ms → 1 ms) left placement, holding sink and seating push unchanged.
 - Raising contact stiffness 4× (40,000 → 160,000) changed holding sink by only hundredths of a millimetre.
 - A press-depth sweep (0–1 mm past the plate) showed seating push scaling with press depth, and every gear still seated at zero press.
