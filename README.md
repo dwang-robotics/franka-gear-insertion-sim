@@ -8,7 +8,7 @@ A simulated Franka Panda arm picks up three spur gears and slides each one onto 
 
 > All results are from simulation. Nothing here was validated on a real robot.
 
-Status: research code from my lab work (June–November 2026), shared to show the method and results. It isn't maintained as a library.
+Status: research code from my lab work (June 2026 – present), shared to show the method and results. It isn't maintained as a library.
 
 ## What the test does
 
@@ -91,4 +91,4 @@ The gear CAD meshes and generated USD files are not included in this repository,
 ## Notes
 
 - The "aim from the gear in the hand" fix uses the simulator's exact gear position. A real robot would need force sensing or vision to do the same.
-- Developed with help from an AI coding assistant. I designed the experiments, diagnosed the force sources and chose the fixes.
+- I designed the experiments, diagnosed the force sources and chose the fixes.
