@@ -27,7 +27,7 @@ Every logged step (10 ms) records:
 
 ### Contact model
 
-Soft contacts let the fingers sink 10–23 mm into the gear, which dropped gears or pulled them back off the shaft. After tuning contact stiffness and damping, finger sink while holding fell from up to **9 mm to about 0.1 mm**. Every gear was placed in all 12 single-gear runs and in the full three-gear run.
+Soft contacts let the fingers sink 10–23 mm into the gear, which dropped gears or pulled them back off the shaft. With heavy steel gears, finger sink peaked at **9 mm** and settled to about 0.7 mm while holding. With lighter gears, stiffer contacts and a 50 mm/s closing limit, the peak is **under 0.2 mm** in the final settings. Every gear was placed in all 12 single-gear runs and in the full three-gear run.
 
 ![Only the stiffest fingers placed all three gears](media/finger_stiffness_outcomes.png)
 
@@ -53,7 +53,7 @@ Large gear, original setup vs. final settings:
 | Release impact | 17.4 N | 0.02 N |
 | Force jitter score | 0.85 | 0.20 (−77%) |
 
-Every gear still seated within about 0.06 mm of the plate, with under 0.1° of tilt.
+In the final three-gear run, every gear ended within 0.15 mm of the plate, with under 0.14° of tilt.
 
 | Before | After |
 |---|---|
